@@ -1,0 +1,4 @@
+id,firstName,lastName,regNo,email
+1,Alice,Wonder,S2024001,alice.w@example.com
+2,Bob,Builder,S2024002,bob.b@example.com
+3,Charlie,Chocolate,S2024003,charlie.c@example.com
